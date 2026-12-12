@@ -272,6 +272,14 @@ consulted. **No native speaker has reviewed these rows.**
 
 Migrated 1,010 previously missing rows for `ar`, `az`, `bs`, `cs`, `da`, `de`, `el`, `es`, `fi`, `fr`, `he`, `hi`, `hu`, `id`, `it`, `ja`, `ka`, `ko`, `nb`, `nl`, `pl`, `pt-br`, `ro`, `ru`, `sr-latn`, `sv`, `ta`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-hans`, `zh-hant` from PhotoCraft's clean-room catalog additions between `photocraft@988044fe73dce2c97b680f5f707baf174b68ebb9` and `photocraft@0ec85da20bddb896f8832226c001cf30872882a7`. Existing shared/app translations were preserved. The migration was AI-assisted; individual translators and native-speaker review of these additions were not recorded in the source, and native-speaker review remains pending. The supported PhotoCraft locale alias `sr` to `sr-latn` was applied; its 29 added Serbian values were transliterated from Cyrillic to Latin using standard Serbian letter mappings (including Lj, Nj and Dž), preserving placeholders and punctuation.
 
+## LightCraft Preview sizing
+
+- cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk, vi, zh-hans, zh-hant: carried from storytold/lightcraft#2434 (branch snapshot 953a13c8). Submitted by @tylerphotos with OpenAI Codex. AI-assisted, with native-speaker review pending.
+
+The 85 translated values are in the locale catalogs, for example
+[`locales/de/lightcraft.tsv`](locales/de/lightcraft.tsv). The [draft lists](docs/catalog-format.md#draft-lists)
+identify those rows by context and English source for review in Weblate.
+
 ## FilmCraft Script window
 
 The Spanish, Japanese, Brazilian Portuguese and Simplified Chinese Script window
@@ -447,7 +455,3 @@ format has no `@msgplural` context.
 - `locales/pt-br/stencilcraft.tsv` (5 rows: `Despeckle`, `Edit Points`, `Gap`, `Grid Options…`, `Perpendicular`).
 
 Written by Lucas Batista (@batistalucasv) with AI assistance from the plain meaning of the English text and existing `pt-br` catalog terminology (`photocraft.tsv`, `vectorcraft.tsv`, `cadcraft.tsv`), reviewed by the contributor (a native speaker). No third-party product's localisation was consulted.
-
-## LightCraft Preview sizing
-
-- cs, de, es, fi, fr, id, it, ja, ka, pl, pt-br, ru, sv, uk, vi, zh-hans, zh-hant: carried from storytold/lightcraft#2434 (branch snapshot 953a13c8). Submitted by @tylerphotos with OpenAI Codex. AI-assisted, with native-speaker review pending.
